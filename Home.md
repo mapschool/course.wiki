@@ -1,4 +1,4 @@
-Welcome to the course wiki!
+Welcome to the course wiki! Add resources and topics of interest:
 
 # Projecting the earth
 
