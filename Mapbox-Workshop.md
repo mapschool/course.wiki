@@ -1,6 +1,6 @@
 # Mapbox Workshop
 
-## Maps as a powerful storytelling medium (20min)
+## Maps as a powerful storytelling medium [20min]
 
 #### [The Two Americas Financing the Trump and Biden Campaigns - NYTimes](https://www.nytimes.com/interactive/2020/10/25/us/politics/trump-biden-campaign-donations.html)
 The interactive map gives a comprehensive understanding of the geographical distribution of campaign funding
