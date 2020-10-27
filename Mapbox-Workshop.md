@@ -1,6 +1,6 @@
 # Mapbox Workshop
 
-## Maps are a powerful storytelling medium
+## Maps as a powerful storytelling medium
 
 #### [The Two Americas Financing the Trump and Biden Campaigns - NYTimes](https://www.nytimes.com/interactive/2020/10/25/us/politics/trump-biden-campaign-donations.html)
 The interactive map gives a comprehensive understanding of the geographical distribution of campaign funding
@@ -32,13 +32,13 @@ Crafting a fun base map style for a yound audience
 
 
 #### [Map Quiz](https://planemad.github.io/map-quiz/)
-A simple map quiz
+A fun map quiz to identify countries of the world
 
-## Two parts to the maps game: preparing a data source <> mapping data into a visual representation
+## The art of maps: preparing a data source <> mapping data into a visual representation
+Mapbox tools fits here -------------------------------------------^ when the data is ready to be visualized
 
 - Mapbox spun off from Development Seed https://twitter.com/ericg/status/987381428877799424?s=20
 - https://www.mapbox.com/
-
 
 
 ## Working with data
@@ -47,7 +47,7 @@ A simple map quiz
 - Coordinate reference system/measurement system: eg. WGS84 (EPSG:4326), Web Mercator (EPSG:5432)
 - Coordinates: eg. longitude & latitude, x & y
 
-### 1. Inspect the data with https://kepler.gl/demo
+### 1. Inspect and understand the data with https://kepler.gl/demo
 - Upload geojson or csv
 - Inspect data tables for available properties
 - Add layer Choose a type of visualization bsed on data geometry: Polygon for area shapes, Point for point shapes
@@ -57,9 +57,11 @@ A simple map quiz
 ### 2. Edit the data with map https://mapshaper.org/
 - See https://github.com/mbloch/mapshaper/wiki/Command-Reference
 
-### 3. Style the data with Mapbox Studio
-- Create new map tileset from geojson, csv or shapefiles
-- Create a new blank map style
+### 3. Style the data with [Mapbox Studio](https://studio.mapbox.com/)
+- Create new map tileset from geojson, csv or shapefiles `tileset>new tileset`
+- Create a new monochrome dark map style `styles>new style`
+- Visualize the data based on a data field
+  - Choropleths https://docs.mapbox.com/help/tutorials/choropleth-studio-gl-pt-1/
 - https://docs.mapbox.com/help/tutorials/#map-design
 
 ### 4. Build a story 
