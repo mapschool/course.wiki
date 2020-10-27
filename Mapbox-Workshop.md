@@ -1,6 +1,6 @@
 # Mapbox Workshop
 
-## Maps as a powerful storytelling medium
+## Maps as a powerful storytelling medium (20min)
 
 #### [The Two Americas Financing the Trump and Biden Campaigns - NYTimes](https://www.nytimes.com/interactive/2020/10/25/us/politics/trump-biden-campaign-donations.html)
 The interactive map gives a comprehensive understanding of the geographical distribution of campaign funding
@@ -41,7 +41,7 @@ Mapbox tools fits here -------------------------------------------^ when the dat
 - https://www.mapbox.com/
 
 
-## Working with data
+## Working with data [40min]
 
 ### 0. Basics of spatial data
 - Coordinate reference system/measurement system: eg. WGS84 (EPSG:4326), Web Mercator (EPSG:5432)
